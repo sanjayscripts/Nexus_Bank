@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="text-center mb-16">
+    <h1 class="font-display text-5xl md:text-7xl font-extrabold mb-6 tracking-tight">
+        Next-Gen <span
+            class="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 via-pink-500 to-red-500">Security.</span>
+    </h1>
+    <p class="text-xl text-gray-400 max-w-2xl mx-auto">
+        Experience seamless, biometric-verified banking. Your face is your key.
+    </p>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+    <!-- Register Card -->
+    <a href="/register"
+        class="glass-panel p-8 group hover:-translate-y-2 transition-all duration-300 relative overflow-hidden">
+        <div
+            class="absolute inset-0 bg-gradient-to-br from-purple-500/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+        </div>
+        <div
+            class="w-14 h-14 rounded-2xl bg-purple-500/20 flex items-center justify-center mb-6 text-2xl text-purple-400 group-hover:scale-110 transition-transform">
+            <i class="fa-solid fa-user-plus"></i>
+        </div>
+        <h3 class="font-display text-2xl font-bold mb-2">Create Account</h3>
+        <p class="text-sm text-gray-400">Register with a 3D facial scan and secure your initial deposit.</p>
+    </a>
+
+    <!-- Transfer Card -->
+    <a href="/transaction"
+        class="glass-panel p-8 group hover:-translate-y-2 transition-all duration-300 relative overflow-hidden">
+        <div
+            class="absolute inset-0 bg-gradient-to-br from-pink-500/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+        </div>
+        <div
+            class="w-14 h-14 rounded-2xl bg-pink-500/20 flex items-center justify-center mb-6 text-2xl text-pink-400 group-hover:scale-110 transition-transform">
+            <i class="fa-solid fa-money-bill-transfer"></i>
+        </div>
+        <h3 class="font-display text-2xl font-bold mb-2">Transfer Funds</h3>
+        <p class="text-sm text-gray-400">Send money instantly using liveness-detected facial verification.</p>
+    </a>
+
+    <!-- Accounts Card -->
+    <a href="/accounts"
+        class="glass-panel p-8 group hover:-translate-y-2 transition-all duration-300 relative overflow-hidden">
+        <div
+            class="absolute inset-0 bg-gradient-to-br from-blue-500/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+        </div>
+        <div
+            class="w-14 h-14 rounded-2xl bg-blue-500/20 flex items-center justify-center mb-6 text-2xl text-blue-400 group-hover:scale-110 transition-transform">
+            <i class="fa-solid fa-address-book"></i>
+        </div>
+        <h3 class="font-display text-2xl font-bold mb-2">View Directory</h3>
+        <p class="text-sm text-gray-400">Access the public directory of registered accounts.</p>
+    </a>
+</div>
+{% endblock %}
